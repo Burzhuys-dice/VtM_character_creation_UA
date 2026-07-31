@@ -513,7 +513,7 @@
   },
   {
     "id": 65,
-    "name": "Авспекс: Денні жахи (Daymares)",
+    "name": "Ауспекс: Денні жахи (Daymares)",
     "type": "flaw",
     "category": "Вади Дисциплін",
     "cost": "-",
@@ -521,7 +521,7 @@
   },
   {
     "id": 66,
-    "name": "Кривава Магія: Анімізм (Sanguinary Animism)",
+    "name": "Чари Крові: Анімізм (Sanguinary Animism)",
     "type": "flaw",
     "category": "Вади Дисциплін",
     "cost": "-",
@@ -553,7 +553,7 @@
   },
   {
     "id": 70,
-    "name": "Затемнення: Бляклий (Faded)",
+    "name": "Затьмарення: Бляклий (Faded)",
     "type": "flaw",
     "category": "Вади Дисциплін",
     "cost": "-",
@@ -569,7 +569,7 @@
   },
   {
     "id": 72,
-    "name": "Потенція: Інстинкт вбивці (Killer Instinct)",
+    "name": "Могутність: Інстинкт вбивці (Killer Instinct)",
     "type": "flaw",
     "category": "Вади Дисциплін",
     "cost": "-",
